@@ -1,0 +1,13 @@
+seed: 0
+n_max: 16
+layers: 2
+d_model: 128
+heads: 4
+ffn_hidden: 256
+context_length: 128
+batch_size: 8
+synthetic_examples: 64
+steps: 2
+learning_rate: 0.0003
+out: outputs/tiny/model.pt
+device: cpu

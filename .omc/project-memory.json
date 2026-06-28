@@ -1,0 +1,319 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1782674931447,
+  "projectRoot": "/Users/pranavr/Developer/Work/Research/No3LM",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Python",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "pyproject.toml"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "pytest",
+        "version": null,
+        "category": "testing"
+      }
+    ],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": "pytest",
+    "lintCommand": "ruff check",
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "docs",
+      "tests"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "__pycache__": {
+      "path": "__pycache__",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1782674931442,
+      "keyFiles": [
+        "main.cpython-312.pyc"
+      ]
+    },
+    "configs": {
+      "path": "configs",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1782674931442,
+      "keyFiles": [
+        "__init__.py",
+        "tiny.yaml"
+      ]
+    },
+    "data": {
+      "path": "data",
+      "purpose": "Data files",
+      "fileCount": 6,
+      "lastAccessed": 1782674931442,
+      "keyFiles": [
+        "__init__.py",
+        "canonicalize.py",
+        "convert_to_permutations.py",
+        "load_solutions.py",
+        "scrape_achim.py"
+      ]
+    },
+    "decode": {
+      "path": "decode",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1782674931443,
+      "keyFiles": [
+        "__init__.py",
+        "masks.py",
+        "sampler.py"
+      ]
+    },
+    "docs": {
+      "path": "docs",
+      "purpose": "Documentation",
+      "fileCount": 1,
+      "lastAccessed": 1782674931443,
+      "keyFiles": [
+        "__init__.py"
+      ]
+    },
+    "envs": {
+      "path": "envs",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1782674931443,
+      "keyFiles": [
+        "__init__.py",
+        "factory.py",
+        "gym_env.py",
+        "metrics.py",
+        "torch_env.py"
+      ]
+    },
+    "eval": {
+      "path": "eval",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1782674931443,
+      "keyFiles": [
+        "__init__.py",
+        "novelty.py"
+      ]
+    },
+    "experiments": {
+      "path": "experiments",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1782674931443,
+      "keyFiles": [
+        "__init__.py",
+        "generalization_pipeline.py",
+        "n10_generalization.py"
+      ]
+    },
+    "models": {
+      "path": "models",
+      "purpose": "Data models",
+      "fileCount": 4,
+      "lastAccessed": 1782674931443,
+      "keyFiles": [
+        "__init__.py",
+        "blocks.py",
+        "config.py",
+        "no_three_lm.py"
+      ]
+    },
+    "outputs": {
+      "path": "outputs",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1782674931444,
+      "keyFiles": [
+        "achim_smoke.jsonl",
+        "smoke_patternboost.jsonl",
+        "smoke_samples.jsonl"
+      ]
+    },
+    "patternboost": {
+      "path": "patternboost",
+      "purpose": null,
+      "fileCount": 8,
+      "lastAccessed": 1782674931444,
+      "keyFiles": [
+        "__init__.py",
+        "elite_pool.py",
+        "export_outputs.py",
+        "generator.py",
+        "heuristics.py"
+      ]
+    },
+    "rl": {
+      "path": "rl",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1782674931444,
+      "keyFiles": [
+        "__init__.py",
+        "ppo_finetune.py",
+        "reinforce_finetune.py",
+        "reward.py",
+        "rollout.py"
+      ]
+    },
+    "tests": {
+      "path": "tests",
+      "purpose": "Test files",
+      "fileCount": 15,
+      "lastAccessed": 1782674931444,
+      "keyFiles": [
+        "__init__.py",
+        "test_decode_masks.py",
+        "test_elite_pool.py",
+        "test_env_masks.py",
+        "test_env_torch_gym_parity.py"
+      ]
+    },
+    "tokenizer": {
+      "path": "tokenizer",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1782674931444,
+      "keyFiles": [
+        "__init__.py",
+        "n3l_tokenizer.py"
+      ]
+    },
+    "training": {
+      "path": "training",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1782674931444,
+      "keyFiles": [
+        "__init__.py",
+        "datasets.py",
+        "known_solutions.py",
+        "objectives.py",
+        "train.py"
+      ]
+    },
+    "utils": {
+      "path": "utils",
+      "purpose": "Utility functions",
+      "fileCount": 2,
+      "lastAccessed": 1782674931444,
+      "keyFiles": [
+        "__init__.py",
+        "device.py"
+      ]
+    },
+    "verify": {
+      "path": "verify",
+      "purpose": null,
+      "fileCount": 4,
+      "lastAccessed": 1782674931444,
+      "keyFiles": [
+        "__init__.py",
+        "incremental.py",
+        "lines.py",
+        "verifier.py"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "pyproject.toml",
+      "accessCount": 1,
+      "lastAccessed": 1782674950986,
+      "type": "file"
+    },
+    {
+      "path": "main.py",
+      "accessCount": 1,
+      "lastAccessed": 1782674951468,
+      "type": "file"
+    },
+    {
+      "path": "no_three_in_line_llm_direct_generation_plan.md",
+      "accessCount": 1,
+      "lastAccessed": 1782674952592,
+      "type": "file"
+    },
+    {
+      "path": "tokenizer/n3l_tokenizer.py",
+      "accessCount": 1,
+      "lastAccessed": 1782674959617,
+      "type": "file"
+    },
+    {
+      "path": "handoff.md",
+      "accessCount": 1,
+      "lastAccessed": 1782674959697,
+      "type": "file"
+    },
+    {
+      "path": "envs/factory.py",
+      "accessCount": 1,
+      "lastAccessed": 1782674960068,
+      "type": "file"
+    },
+    {
+      "path": "configs/tiny.yaml",
+      "accessCount": 1,
+      "lastAccessed": 1782674960439,
+      "type": "file"
+    },
+    {
+      "path": "verify/verifier.py",
+      "accessCount": 1,
+      "lastAccessed": 1782674967734,
+      "type": "file"
+    },
+    {
+      "path": "data/types.py",
+      "accessCount": 1,
+      "lastAccessed": 1782674968776,
+      "type": "file"
+    },
+    {
+      "path": "autoresearch.sh",
+      "accessCount": 1,
+      "lastAccessed": 1782674969296,
+      "type": "file"
+    },
+    {
+      "path": "training/train.py",
+      "accessCount": 1,
+      "lastAccessed": 1782674969348,
+      "type": "file"
+    },
+    {
+      "path": "CLAUDE.md",
+      "accessCount": 1,
+      "lastAccessed": 1782675012219,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

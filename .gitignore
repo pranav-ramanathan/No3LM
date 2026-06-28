@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environments
+.venv/
+.env
+
+# Outputs
+outputs/
+*.pt
+*.pth
+*.ckpt
+
+# OS
+.DS_Store
